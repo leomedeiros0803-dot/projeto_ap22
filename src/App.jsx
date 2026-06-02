@@ -1,9 +1,11 @@
 import { Hero, CustomerReviews, Footer, PopularProducts, Services, SpecialOffer, Subscribe, SuperQuality } from "./sections";
 import Nav from './components/Nav'
+import LonardoLanding from './components/LonardoLanding'
 
 const App = () => (
   <main className="realtive">
     <Nav />
+    <section id="lonardo" className="padding"><LonardoLanding /></section>
     <section className="xl:padding-l wide:padding-r padding-b"><Hero /></section>
     <section className="padding"><PopularProducts /></section>
     <section className="padding"><SuperQuality /></section>

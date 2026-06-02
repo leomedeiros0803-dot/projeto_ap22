@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lucas Martins — Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="personal-landing.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#">Lucas Martins</a>
+      <nav class="nav">
+        <a href="#about">Sobre</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Oi, eu sou <span>Lucas Martins</span></h1>
+          <p class="lead">Designer de produto e desenvolvedor front-end que transforma ideias em experiências digitais elegantes e acessíveis.</p>
+          <p class="meta">Baseado em São Paulo — Disponível para contratos remotos</p>
+          <div class="actions">
+            <a class="btn primary" href="#contact">Contratar</a>
+            <a class="btn" href="https://example.com/cv-lucas-martins.pdf">Baixar CV</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Lucas Martins" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>Sobre mim</h2>
+        <p>Sou um profissional apaixonado por design centrado no usuário, animações sutis e front-ends performáticos. Tenho mais de 6 anos de experiência trabalhando com startups e agências, liderando projetos desde o discovery até a entrega.</p>
+        <p>Gosto de resolver problemas complexos com soluções simples, documentar decisões e colaborar estreitamente com times multidisciplinares.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <ul class="skill-list">
+          <li>Design de Produto</li>
+          <li>Figma / Prototipagem</li>
+          <li>HTML, CSS, JavaScript (React)</li>
+          <li>Acessibilidade (WCAG)</li>
+          <li>Performance Web</li>
+          <li>Testes de usabilidade</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Projetos em destaque</h2>
+        <div class="grid projects-grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="Projeto 1">
+            <h3>App de Reservas "ReserveNow"</h3>
+            <p>Design de fluxo de reserva e implementação front-end com foco em acessibilidade e performance. Resultou em +32% de conversões.</p>
+            <a class="card-link" href="#">Ver projeto</a>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=60" alt="Projeto 2">
+            <h3>Plataforma de Educação "LearnUp"</h3>
+            <p>Criação de design system e componentes reutilizáveis; aceleração do tempo de entrega em 40%.</p>
+            <a class="card-link" href="#">Ver projeto</a>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=60" alt="Projeto 3">
+            <h3>Landing de Lançamento "Pulse"</h3>
+            <p>Landing minimalista com microinterações e otimização para SEO; Aumento de visitas e engajamento.</p>
+            <a class="card-link" href="#">Ver projeto</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contato</h2>
+        <p>Quer trabalhar comigo ou apenas dizer oi? Envie uma mensagem — eu respondo em até 48 horas.</p>
+        <div class="contact-grid">
+          <form class="contact-form" action="mailto:lucas.martins@example.com" method="post" enctype="text/plain">
+            <label>Nome</label>
+            <input type="text" name="name" placeholder="Seu nome" required>
+
+            <label>Email</label>
+            <input type="email" name="email" placeholder="seu@exemplo.com" required>
+
+            <label>Mensagem</label>
+            <textarea name="message" rows="4" placeholder="Como posso ajudar?" required></textarea>
+
+            <button class="btn primary" type="submit">Enviar</button>
+          </form>
+
+          <aside class="contact-info">
+            <h3>Informações</h3>
+            <p><strong>Email:</strong> lucas.martins@example.com</p>
+            <p><strong>Telefone:</strong> +55 (11) 9 9999-9999</p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/lucasmartins" target="_blank">linkedin.com/in/lucasmartins</a></p>
+            <p><strong>Localização:</strong> São Paulo, Brasil</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Lucas Martins — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
